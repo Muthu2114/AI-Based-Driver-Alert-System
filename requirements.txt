@@ -1,0 +1,25 @@
+# Core dependencies for Driver Drowsiness Detection System
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Face and pose detection
+mediapipe>=0.10.0
+
+# Deep Learning (for future CNN-LSTM training)
+tensorflow>=2.13.0
+keras>=2.13.0
+
+# Object Detection (for Module 2)
+ultralytics>=8.0.0
+
+# Serial communication (for Module 3 - ESP32)
+pyserial>=3.5
+
+# Audio (for alerts)
+pygame>=2.5.0
+
+# Additional utilities
+Pillow>=10.0.0
+scipy>=1.11.0
