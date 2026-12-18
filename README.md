@@ -2,17 +2,6 @@
 
 **Academic Project - Final Year**
 
-## ⚠️ IMPORTANT DISCLAIMER
-
-This is an **experimental prototype for academic demonstration purposes only**.
-
-- **NO real vehicle control** is implemented
-- **NO steering control** is implemented
-- Input is from a **laptop webcam** or **recorded video**
-- This system is **NOT intended for real-world driving applications**
-
----
-
 ## Project Overview
 
 This project implements a multi-module driver monitoring system that detects:
